@@ -6,10 +6,31 @@ from hang_doi import LinkedQueue
 
 
 def test_roi_benh_nhan_cuoi_hang():
-    # HOAN_THIEN
-    assert False, "Chưa viết test"
+    queue = LinkedQueue()
+
+    queue.enqueue("BN001")
+    queue.enqueue("BN002")
+    queue.enqueue("BN003")
+
+    result = queue.roi_hang("BN003")
+
+    assert result == True
+    assert queue.to_list() == ["BN001", "BN002"]
+
+    queue.enqueue("BN004")
+
+    assert queue.to_list() == ["BN001", "BN002", "BN004"]
+
 
 
 def test_roi_benh_nhan_dau_hang():
-    # HOAN_THIEN
-    assert False, "Chưa viết test"
+    queue = LinkedQueue()
+
+    queue.enqueue("BN001")
+    queue.enqueue("BN002")
+
+    result = queue.roi_hang("BN001")
+
+    assert result == True
+    assert queue.dequeue() == "BN002"
+    assert queue.size() == 0

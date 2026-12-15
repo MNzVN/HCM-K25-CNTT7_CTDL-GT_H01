@@ -1,11 +1,11 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 02
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Họ tên:** Trần Hiếu Nghĩa
+- **Lớp:** CNTT7
+- **Link repository:** https://github.com/MNzVN/HCM-K25-CNTT7_CTDL-GT_H01
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** ChatGPT
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**https://chatgpt.com/share/6b20adf8-9fa8-83ec-adc4-9175af5667af
 
 ## 4.6. Bệnh nhân rời hàng chờ
 
@@ -20,7 +20,7 @@
 ### Kết quả chạy python -m pytest -q test_roi_hang.py
 
 ```text
-(Dán kết quả vào đây – xoá dòng này)
+![alt text](image-1.png)
 
 ```
 
@@ -29,7 +29,7 @@
 ### a) Kết quả chạy python kiem_chung.py
 
 ```text
-(Dán toàn bộ kết quả vào đây – xoá dòng này)
+![alt text](image.png)
 
 ```
 
